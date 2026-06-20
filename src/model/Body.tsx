@@ -10,10 +10,10 @@ const Body = forwardRef<THREE.Group | null>((_, ref) => {
         <meshStandardMaterial color="#5B9BD5" metalness={0.35} roughness={0.30} envMapIntensity={1.2} />
       </mesh>
 
-      {/* Neck connector */}
-      <mesh position={[0, 0.1, -0.85]} rotation={[0.3, 0, 0]} castShadow>
-        <cylinderGeometry args={[0.18, 0.22, 0.28, 16]} />
-        <meshStandardMaterial color="#4A85BE" metalness={0.4} roughness={0.35} />
+      {/* Neck connector - bridges abdomen to head */}
+      <mesh position={[0, 0.18, -0.82]} rotation={[0.25, 0, 0]} castShadow>
+        <cylinderGeometry args={[0.16, 0.20, 0.32, 16]} />
+        <meshStandardMaterial color="#4A80BB" metalness={0.45} roughness={0.32} />
       </mesh>
 
       {/* Abdomen rear antenna nub */}
